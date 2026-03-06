@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Data Murid</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card">
+        <h1>Masukan jumlah murid</h1>
+        <input type="number" id="jumlahMurid" placeholder="Jumlah Murid">
+        <button onclick="jumlah()">Tentukan Jumlah</button>
+
+        <div id="formContainer"></div>
+
+        <div id="editFormContainer" class="edit">
+            <h3>Edit Data Murid</h3>
+            <input type="hidden" id="editIndex">
+            <input type="text" id="editNama" placeholder="Nama Baru" class="edit-input">
+            <input type="text" id="editKelas" placeholder="Kelas Baru" class="edit-input">
+            <input type="number" id="editNilai" placeholder="Nilai Baru" class="edit-input">
+            <button onclick="saveUpdate()" class="update-btn">Update</button>
+            <button onclick="cancelEdit()" class="cancel-btn">Batal</button>
+        </div>
+
+        <h1>hasilnya</h1>
+        <div id="hasil"></div>
+
+        <button id="submitBtn" onclick="showData()">Masukan Data</button>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
